@@ -8,7 +8,7 @@ export const sponsors: SponsorInfo[] = [
   },
   {
     tier: 2,
-    to: 'https://epicmax.com/',
+    to: 'https://epicmax.co/',
     image: 'epicmax',
     title: 'Epicmax - Vue.js Development Company',
     alt: 'Epicmax logo',
